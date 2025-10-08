@@ -1,0 +1,298 @@
+<!--
+Project: Starter Multi-page HTML/CSS/JS Website
+Files included below (copy each into its own file structure):
+- index.html
+- about.html
+- contact.html
+- assets/styles.css
+- assets/script.js
+- assets/images/ (placeholder)
+
+Instructions: create folders, paste each file's contents into the corresponding file, then open index.html in a browser.
+-->
+
+<!-- FILE: index.html -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Acme — Modern Multi-page Starter</title>
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">Acme</a>
+        <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">☰</button>
+        <nav id="primary-nav" class="primary-nav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1>Beautiful, fast starter template</h1>
+          <p>Multi-page HTML + CSS + vanilla JavaScript — responsive, accessible and easy to customize.</p>
+          <p><a class="btn" href="about.html">Learn more</a> <a class="btn ghost" href="contact.html">Get in touch</a></p>
+        </div>
+      </section>
+
+      <section class="features container">
+        <article class="card">
+          <h3>Responsive</h3>
+          <p>Designed mobile-first and scales cleanly to desktop sizes.</p>
+        </article>
+        <article class="card">
+          <h3>Accessible</h3>
+          <p>Semantic HTML, keyboard-friendly navigation and ARIA attributes where needed.</p>
+        </article>
+        <article class="card">
+          <h3>Lightweight</h3>
+          <p>Minimal dependencies and small bundle size — just one CSS and one JS file.</p>
+        </article>
+      </section>
+
+      <section class="cta container">
+        <h2>Ready to start your site?</h2>
+        <p>Use this template to prototype or launch micro sites quickly.</p>
+        <a class="btn" href="contact.html">Contact us</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Acme. Built with ♥.</p>
+        <p class="small">Template: index.html / about.html / contact.html + assets (styles.js)</p>
+      </div>
+    </footer>
+
+    <script src="assets/script.js" defer></script>
+  </body>
+</html>
+
+
+<!-- FILE: about.html -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About — Acme</title>
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">Acme</a>
+        <button id="nav-toggle-2" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav-2">☰</button>
+        <nav id="primary-nav-2" class="primary-nav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" aria-current="page">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <h1>About Acme</h1>
+      <p>Acme provides fast, accessible, and modern starter templates for small projects and prototypes. This page shows how to create simple content pages that remain consistent across your site.</p>
+
+      <section class="team">
+        <h2>Our team</h2>
+        <div class="grid">
+          <div class="card small">
+            <h3>Asha</h3>
+            <p>Founder & Designer</p>
+          </div>
+          <div class="card small">
+            <h3>Ravi</h3>
+            <p>Lead Developer</p>
+          </div>
+          <div class="card small">
+            <h3>Meera</h3>
+            <p>Customer Success</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year-2"></span> Acme.</p>
+      </div>
+    </footer>
+
+    <script src="assets/script.js" defer></script>
+  </body>
+</html>
+
+
+<!-- FILE: contact.html -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — Acme</title>
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">Acme</a>
+        <button id="nav-toggle-3" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav-3">☰</button>
+        <nav id="primary-nav-3" class="primary-nav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <h1>Contact us</h1>
+      <p>Send us a message — the form below does a basic client-side validation.</p>
+
+      <form id="contact-form" class="form">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <button class="btn" type="submit">Send message</button>
+        <p id="form-status" role="status" aria-live="polite" class="small"></p>
+      </form>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year-3"></span> Acme.</p>
+      </div>
+    </footer>
+
+    <script src="assets/script.js" defer></script>
+  </body>
+</html>
+
+
+<!-- FILE: assets/styles.css -->
+/* Simple, modern CSS: mobile-first */
+:root{
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --text:#1f2937;
+  --accent:#0b74de;
+  --muted:#6b7280;
+  --radius:12px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;color:var(--text);background:var(--bg);line-height:1.5}
+.container{max-width:1100px;margin:0 auto;padding:1.25rem}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:700;color:var(--text);text-decoration:none;font-size:1.125rem}
+.nav-toggle{background:none;border:0;font-size:1.25rem;display:inline-block}
+.primary-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1rem}
+.primary-nav a{text-decoration:none;color:var(--text);padding:.35rem .5rem;border-radius:8px}
+.primary-nav a:hover, .primary-nav a[aria-current]{background:rgba(11,116,222,.08)}
+.hero{padding:3rem 0;text-align:center}
+.hero h1{font-size:1.75rem;margin:.25rem 0}
+.hero p{color:var(--muted);max-width:700px;margin:.5rem auto}
+.btn{display:inline-block;background:var(--accent);color:white;padding:.6rem 1rem;border-radius:10px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--accent);border:2px solid rgba(11,116,222,.12)}
+.features{display:grid;grid-template-columns:1fr;gap:1rem;padding:2rem 0}
+.card{background:var(--card);padding:1rem;border-radius:var(--radius);box-shadow:0 6px 18px rgba(31,41,55,.06)}
+.card.small{padding:.75rem}
+.grid{display:grid;grid-template-columns:repeat(1,1fr);gap:1rem}
+.cta{text-align:center;padding:2rem 0}
+.site-footer{padding:1rem 0;color:var(--muted);text-align:center}
+.form{max-width:640px}
+.form label{display:block;margin-top:1rem;font-weight:600}
+.form input,.form textarea{width:100%;padding:.6rem;border-radius:10px;border:1px solid #e6e9ef;margin-top:.35rem}
+.small{font-size:.9rem;color:var(--muted)}
+
+/* Larger screens */
+@media(min-width:700px){
+  .hero h1{font-size:2.25rem}
+  .features{grid-template-columns:repeat(3,1fr)}
+  .grid{grid-template-columns:repeat(3,1fr)}
+}
+
+/* Accessibility helpers */
+:focus{outline:3px solid rgba(11,116,222,.18);outline-offset:2px}
+
+
+/* Hide mobile nav by default on small screens */
+@media(max-width:699px){
+  .primary-nav{position:absolute;right:1rem;top:64px;background:var(--card);border-radius:12px;padding:.5rem;box-shadow:0 10px 30px rgba(31,41,55,.08);display:none}
+  .primary-nav[data-open="true"]{display:block}
+  .primary-nav ul{flex-direction:column;gap:.25rem}
+}
+
+
+<!-- FILE: assets/script.js -->
+// Small vanilla JS: nav toggle, form validation, and current year injection
+(function(){
+  function qs(sel,root=document){return root.querySelector(sel)}
+  function qsa(sel,root=document){return Array.from(root.querySelectorAll(sel))}
+
+  // Toggle navigation (works for multiple pages with different toggle IDs)
+  const toggles = qsa('.nav-toggle');
+  toggles.forEach(btn=>{
+    const controls = btn.getAttribute('aria-controls');
+    const nav = qs('#'+controls);
+    btn.addEventListener('click',()=>{
+      const open = nav.getAttribute('data-open') === 'true';
+      nav.setAttribute('data-open', String(!open));
+      btn.setAttribute('aria-expanded', String(!open));
+    });
+  });
+
+  // Insert current year in footer spots
+  const year = new Date().getFullYear();
+  ['#year','#year-2','#year-3'].forEach(id=>{
+    const el = qs(id);
+    if(el) el.textContent = year;
+  });
+
+  // Basic contact form validation + simulated submit
+  const form = qs('#contact-form');
+  if(form){
+    form.addEventListener('submit', function(evt){
+      evt.preventDefault();
+      const name = qs('#name').value.trim();
+      const email = qs('#email').value.trim();
+      const message = qs('#message').value.trim();
+      const status = qs('#form-status');
+
+      // simple validations
+      if(name.length < 2){status.textContent = 'Please enter your name.'; qs('#name').focus(); return}
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){status.textContent = 'Please enter a valid email.'; qs('#email').focus(); return}
+      if(message.length < 10){status.textContent = 'Message should be at least 10 characters.'; qs('#message').focus(); return}
+
+      status.textContent = 'Sending message...';
+
+      // Simulate network request
+      setTimeout(()=>{
+        status.textContent = 'Thanks — your message has been sent (simulated).';
+        form.reset();
+      }, 700);
+    });
+  }
+})();
